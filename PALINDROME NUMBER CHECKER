@@ -1,0 +1,29 @@
+#include <stdio.h>
+void  palindrome(int a){
+ int original, reverse = 0, remainder;
+ original = a;
+    while (a > 0)
+    {
+        remainder = a % 10;
+        reverse = reverse * 10 + remainder;
+        a = a / 10;
+    }
+
+    if (original == reverse)
+    {
+        printf("The number is Palindrome.");
+    }
+    else
+    {
+        printf("The number is not Palindrome.");
+    }
+  
+}
+int main()
+{
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    palindrome(num);
+      return 0;
+}
